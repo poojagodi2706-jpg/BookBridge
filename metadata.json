@@ -1,0 +1,6 @@
+{
+  "name": "BookBridge",
+  "description": "Digital Public Library and Book Exchange with 50+ real open-access books, eye-comfort reading modes, wishlist, reading history, and peer-to-peer book exchange.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

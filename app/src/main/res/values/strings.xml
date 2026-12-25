@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BookBridge</string>
+    <string name="app_tagline">Digital Public Library &amp; Book Exchange</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_reading">Reading</string>
+    <string name="nav_exchange">Exchange</string>
+    <string name="nav_wishlist">Wishlist</string>
+    <string name="nav_suggestions">Suggestions</string>
+    <string name="nav_history">History</string>
+    <string name="nav_about">About Us</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_eye">Eye Protect</string>
+    <string name="cd_brand_logo">BookBridge logo</string>
+    <string name="cd_library_bg">Library background</string>
+    <string name="cd_exchange_banner">Book exchange bridge illustration</string>
+</resources>
